@@ -63,6 +63,40 @@ if df is None:
 
 df = df.fillna('')
 
+bangla_digits_map = {'0':'০','1':'১','2':'২','3':'৩','4':'৪','5':'৫','6':'৬','7':'৭','8':'৮','9':'৯'}
+
+def to_bengali_str(val):
+    if not val or val == 'nan':
+        return ''
+    return ''.join(bangla_digits_map.get(c, c) for c in str(val))
+
+def format_meeting_date(date_val):
+    if not date_val or date_val == 'nan':
+        return ''
+    date_str = str(date_val).strip()
+    m = re.match(r'^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$', date_str)
+    if m:
+        day, month, year = m.groups()
+        months_map = {
+            '01': 'জানুয়ারি', '1': 'জানুয়ারি',
+            '02': 'ফেব্রুয়ারি', '2': 'ফেব্রুয়ারি',
+            '03': 'মার্চ', '3': 'মার্চ',
+            '04': 'এপ্রিল', '4': 'এপ্রিল',
+            '05': 'মে', '5': 'মে',
+            '06': 'জুন', '6': 'জুন',
+            '07': 'জুলাই', '7': 'জুলাই',
+            '08': 'আগস্ট', '8': 'আগস্ট',
+            '09': 'সেপ্টেম্বর', '9': 'সেপ্টেম্বর',
+            '10': 'অক্টোবর',
+            '11': 'নভেম্বর',
+            '12': 'ডিসেম্বর'
+        }
+        b_day = to_bengali_str(int(day))
+        b_month = months_map.get(month, month)
+        b_year = to_bengali_str(year)
+        return f"{b_day} {b_month}, {b_year}"
+    return to_bengali_str(date_str)
+
 # Fuzzy column finder
 def find_col(df, keywords):
     for col in df.columns:
@@ -78,9 +112,10 @@ a_no_col = find_col(df, ['এজেন্ডা নম্বর', 'এজেন�
 subj_col = find_col(df, ['বিষয়', 'Subject']) or (df.columns[3] if len(df.columns) > 3 else None)
 dec_col = find_col(df, ['সিদ্ধান্ত', 'Decision']) or (df.columns[4] if len(df.columns) > 4 else None)
 fine_col = find_col(df, ['জরিমানা', 'Fine']) or (df.columns[5] if len(df.columns) > 5 else None)
-# Column G (Index 6) is strictly for Implementation Department
 impl_col = find_col(df, ['বাস্তবায়ন', 'দপ্তর', 'বিভাগ', 'Implementation']) or (df.columns[6] if len(df.columns) > 6 else None)
 status_col = find_col(df, ['অবস্থা', 'স্ট্যাটাস', 'Status'])
+page_col = find_col(df, ['পৃষ্ঠা', 'Page'])
+remarks_col = find_col(df, ['মন্তব্য', 'Remarks', 'Comment'])
 
 meetings_dict = {}
 
@@ -93,23 +128,30 @@ for idx, row in df.iterrows():
     fine = str(row.get(fine_col, '') if fine_col else '').strip()
     impl = str(row.get(impl_col, '') if impl_col else '').strip()
     status = str(row.get(status_col, '') if status_col else '').strip()
+    page = str(row.get(page_col, '') if page_col else '').strip()
+    remarks = str(row.get(remarks_col, '') if remarks_col else '').strip()
 
     if not m_no or m_no == 'nan':
         continue
 
+    m_no = to_bengali_str(m_no)
     # Ensure format like "২৭৮তম"
     if not ('তম' in m_no or 'th' in m_no.lower() or 'মিটিং' in m_no):
         m_no = f"{m_no}তম"
 
+    formatted_date = format_meeting_date(m_date)
+
     if m_no not in meetings_dict:
         meetings_dict[m_no] = {
             "meeting_number": m_no,
-            "meeting_date": m_date,
+            "meeting_date": formatted_date,
             "agendas": []
         }
 
+    agenda_num_bengali = to_bengali_str(a_no) if a_no and a_no != 'nan' else to_bengali_str(len(meetings_dict[m_no]["agendas"]) + 1)
+
     meetings_dict[m_no]["agendas"].append({
-        "agenda_no": a_no if a_no and a_no != 'nan' else str(len(meetings_dict[m_no]["agendas"]) + 1),
+        "agenda_no": agenda_num_bengali,
         "subject": subject if subject != 'nan' else '',
         "decision": decision if decision != 'nan' else '',
         "fine_amount": fine if fine != 'nan' else '',
@@ -118,7 +160,9 @@ for idx, row in df.iterrows():
             "tables": [],
             "implementation": impl if impl and impl != 'nan' else "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": status if status and status != 'nan' else "চলমান"
+            "case_status": status if status and status != 'nan' else "চলমান",
+            "page": to_bengali_str(page),
+            "remarks": remarks if remarks != 'nan' else ''
         }
     })
 

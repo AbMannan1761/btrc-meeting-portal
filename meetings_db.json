@@ -1,6 +1,42 @@
 {
   "meetings": [
     {
+      "meeting_number": "৩১০তম",
+      "meeting_date": "২৪ আগস্ট, ২০২৬",
+      "agendas": [
+        {
+          "agenda_no": "০৭",
+          "subject": "Novocom Ltd এর বিরুদ্ধে আরোপিত প্রশাসনিক জরিমানা বাংলাদেশ টেলিযোগাযোগ আইন, ২০০১ (সংশোধন-২০২৬) এর ধারা-৬৫ (৫) অনুযায়ী পুনর্বিবেচনা প্রসঙ্গে।",
+          "decision": "নভোকম লিমিটেডের ল্যান্ডিং স্টেশনে সুইচ স্থাপনের কার্যক্রমটি আইটিসি লাইসেন্সের শর্ত নং ১৬- এর আওতাধীন আইনসম্মত \"কো-লোকেশেন (Collocation)\" সুবিধা হিসেবে প্রতীয়মান হওয়ায় উক্ত কার্যক্রমকে ইনফ্রাস্ট্রাকচার শেয়ারিং গাইডলাইন-এর লঙ্ঘন হিসেবে গণ্য করা যায় না বিধায় ৩০১ তম কমিশন সভায় গৃহীত সিদ্ধান্ত পুনর্বিবেচনামূলক নিম্নলিখিত সিদ্ধান্ত গৃহীত হলোঃ\n১। টেলিযোগাযোগ আইন, ২০০১-এর ধারা ৬৫(৪) অনুযায়ী নিযুক্ত কর্মকর্তা কর্তৃক নভোকম লিমিটেডের ওপর আরোপিত প্রশাসনিক জরিমানা বহাল রাখার সুপারিশ এতদ্বারা বাতিল করা হলো। একই সঙ্গে নভোকম লিমিটেডের ওপর আরোপিত ৫০,০০,০০০/- (পঞ্চাশ লক্ষ) টাকা প্রশাসনিক জরিমানা বাতিল করা হলো।\n০২। ভবিষ্যতে অনুরূপ কোনো কো-লোকেশন (Collocation) সংযোগ/সুবিধা প্রদান বা স্থাপনের ক্ষেত্রে স্বচ্ছতা ও প্রাতিষ্ঠানিক জবাবদিহিতা নিশ্চিত করার লক্ষ্যে নভোকম লিমিটেডকে উক্ত কার্যক্রমের বিষয়ে কমিশনকে লিখিতভাবে পূর্বে অবহিত করার নির্দেশ প্রদান করা হলো।",
+          "fine_amount": "",
+          "details": {
+            "presentation_summary": "বিষয়: Novocom Ltd এর বিরুদ্ধে আরোপিত প্রশাসনিক জরিমানা বাংলাদেশ টেলিযোগাযোগ আইন, ২০০১ (সংশোধন-২০২৬) এর ধারা-৬৫ (৫) অনুযায়ী পুনর্বিবেচনা প্রসঙ্গে।",
+            "tables": [],
+            "implementation": "ইএন্ডআই ডিরেক্টরেট বিভাগ",
+            "assigned_inspector": "",
+            "case_status": "চলমান",
+            "page": "২৮-২৯",
+            "remarks": "পূর্বে আরোপিত ৫০,০০,০০০/- টাকা জরিমানা পুনর্বিবেচনাপূর্বক বাতিল করা হয়েছে।"
+          }
+        },
+        {
+          "agenda_no": "০৮",
+          "subject": "কমিশনের এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এর কার্যক্রমের অগ্রগতি প্রতিবেদন সংক্রান্ত বিষয়ে অবগতকরণ প্রসঙ্গে।",
+          "decision": "কমিশনের এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এর কার্যক্রমের অগ্রগতি প্রতিবেদনের বিষয়ে কমিশন অবগত হলো।",
+          "fine_amount": "",
+          "details": {
+            "presentation_summary": "বিষয়: কমিশনের এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এর কার্যক্রমের অগ্রগতি প্রতিবেদন সংক্রান্ত বিষয়ে অবগতকরণ প্রসঙ্গে।",
+            "tables": [],
+            "implementation": "ইএন্ডআই ডিরেক্টরেট বিভাগ",
+            "assigned_inspector": "",
+            "case_status": "চলমান",
+            "page": "৩০-৩২",
+            "remarks": ""
+          }
+        }
+      ]
+    },
+    {
       "meeting_number": "৩০৯তম",
       "meeting_date": "২৭ জুলাই, ২০২৬",
       "agendas": [
@@ -14,7 +50,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং প্রশাসন বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -27,7 +65,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -40,7 +80,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট, এবং লিগ্যাল শাখা, এলএল বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -53,7 +95,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -72,7 +116,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -85,7 +131,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -98,7 +146,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট, অর্থ, হিসাব ও রাজস্ব বিভাগ এবং এসএম বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -111,7 +161,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ,\nবিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -124,7 +176,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -137,7 +191,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -150,7 +206,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -163,7 +221,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং লিগ্যাল ও লাইসেন্সিং (এলএল) বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -182,7 +242,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং প্রশাসন বিভাগ, বিটিআরসি।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -201,7 +263,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -214,7 +278,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও লিগ্যাল বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -227,7 +293,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও লিগ্যাল বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -240,7 +308,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও লিগ্যাল বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -253,7 +323,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -266,7 +338,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -279,7 +353,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -292,7 +368,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -305,7 +383,9 @@
             "tables": [],
             "implementation": "ইঞ্জিনিয়ারিং অ্যান্ড অপারেশন্স বিভাগ এবং ইএন্ডআই।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -318,7 +398,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট এবং অর্থ বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -331,7 +413,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -344,7 +428,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও লিগ্যাল বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -357,7 +443,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও সিস্টেমস এন্ড সার্ভিসেস বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -376,7 +464,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -389,7 +479,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -402,7 +494,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -415,7 +509,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -428,7 +524,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -441,7 +539,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -454,7 +554,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট\nপ্রশাসনিক বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -467,7 +569,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট\nপ্রশাসনিক বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -486,7 +590,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -499,7 +605,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -512,7 +620,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -525,7 +635,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -538,7 +650,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -551,7 +665,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -564,7 +680,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এল এল এবং অর্থ,হিসাব ও রজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -577,7 +695,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এল এল এবং অর্থ,হিসাব ও রজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -590,7 +710,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এল এল এবং অর্থ,হিসাব ও রজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -603,7 +725,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এল এল এবং অর্থ,হিসাব ও রজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -616,7 +740,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এল এল এবং অর্থ,হিসাব ও রজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -629,7 +755,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -642,7 +770,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং এল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -655,7 +785,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -668,7 +800,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -681,7 +815,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -694,7 +830,9 @@
             "tables": [],
             "implementation": "লিগ্যাল অ্যান্ড লাইসেন্সিং বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -713,7 +851,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -726,7 +866,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -745,7 +887,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই, স্পেকট্রাম, সিস্টেমস এন্ড সার্ভিসেস ডিরেক্টরেট এবং মোবাইল অপারেটরবৃন্দ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -758,7 +902,9 @@
             "tables": [],
             "implementation": "প্রশাসন বিভাগ ও অর্থ বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -771,7 +917,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট, অর্থ বিভাগ ও স্পেকট্রাম বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -784,7 +932,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -797,7 +947,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও এলএল বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -816,7 +968,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, প্রশাসন এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -829,7 +983,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, প্রশাসন এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -842,7 +998,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -855,7 +1013,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -868,7 +1028,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -881,7 +1043,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -894,7 +1058,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং এল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -907,7 +1073,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই, এবং \nঅর্থ, হিসাব ও রাজস্ব\nবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -920,7 +1088,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -933,7 +1103,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -946,7 +1118,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -959,7 +1133,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -972,7 +1148,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -985,7 +1163,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -998,7 +1178,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1011,7 +1193,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1030,7 +1214,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1049,7 +1235,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1062,7 +1250,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং উপস্থাপন করা হয়নি",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1075,7 +1265,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1094,7 +1286,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1107,7 +1301,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1120,7 +1316,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1133,7 +1331,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1146,7 +1346,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1159,7 +1361,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1172,7 +1376,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1185,7 +1391,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1198,7 +1406,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1211,7 +1421,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1224,7 +1436,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1243,7 +1457,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1256,7 +1472,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1275,7 +1493,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডও এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1288,7 +1508,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1301,7 +1523,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1314,7 +1538,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডও এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1327,7 +1553,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ড ও এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1346,7 +1574,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1359,7 +1589,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1372,7 +1604,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1385,7 +1619,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1398,7 +1634,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1411,7 +1649,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1424,7 +1664,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1437,7 +1679,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1450,7 +1694,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1463,7 +1709,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1476,7 +1724,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1489,7 +1739,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1502,7 +1754,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1515,7 +1769,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1534,7 +1790,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  ও ইএন্ড ওবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1547,7 +1805,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1560,7 +1820,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং কমিটি টা নতুন করে গঠন করা প্রয়োজন",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1573,7 +1835,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1586,7 +1850,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1599,7 +1865,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1612,7 +1880,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1625,7 +1895,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1638,7 +1910,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1651,7 +1925,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1664,7 +1940,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1677,7 +1955,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  ও ইএন্ড ওবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1690,7 +1970,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1703,7 +1985,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1716,7 +2000,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট ও অর্থ, হিসাব ও রাজস্ব বিভাগ।",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1729,7 +2015,9 @@
             "tables": [],
             "implementation": "E&I",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1742,7 +2030,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1755,7 +2045,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1768,7 +2060,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1781,7 +2075,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1800,7 +2096,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং এল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1813,7 +2111,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1826,7 +2126,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1839,7 +2141,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1852,7 +2156,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1865,7 +2171,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1878,7 +2186,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1891,7 +2201,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1904,7 +2216,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1917,7 +2231,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1930,7 +2246,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1943,7 +2261,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1956,7 +2276,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -1969,7 +2291,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -1988,7 +2312,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2001,7 +2327,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  ও ইএন্ড ওবিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -2020,7 +2348,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2033,7 +2363,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2046,7 +2378,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2059,7 +2393,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব এবং ইএন্ডও বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2072,7 +2408,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব  বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2085,7 +2423,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2098,7 +2438,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2111,7 +2453,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2124,7 +2468,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2137,7 +2483,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2150,7 +2498,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2163,7 +2513,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2176,7 +2528,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2189,7 +2543,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2202,7 +2558,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2215,7 +2573,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2228,7 +2588,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2241,7 +2603,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2254,7 +2618,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2267,7 +2633,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2280,7 +2648,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2293,7 +2663,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ড ও বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2306,7 +2678,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2319,7 +2693,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2332,7 +2708,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2345,7 +2723,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2358,7 +2738,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2371,7 +2753,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2384,7 +2768,9 @@
             "tables": [],
             "implementation": "E&I",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -2403,7 +2789,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ড আই এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2416,33 +2804,39 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
           "agenda_no": "৩০",
-          "subject": "Dotlines Bangladesh Ltd. (A2P SMS Aggregator) এর পরিদর্শন ও আইনানুগ ব্যবস্থা গ্রহণ সংক্রান্ত",
-          "decision": "অটোমেটেড বিলিং সিস্টেম স্থাপন করা হয়েছে বিষয়টি \nকমিশন অবগত হল।",
+          "subject": "A2P SMS Aggregator Enlistment Certificate প্রাপ্ত প্রতিষ্ঠান Dotlines Bangladesh Limited নামক প্রতিষ্ঠানটির স্থাপনায় Automated Billing System স্থাপন",
+          "decision": "A2P SMS Aggregator Enlistment Certificate প্রাপ্ত প্রতিষ্ঠান Dotlines Bangladesh Limited নামক প্রতিষ্ঠানটির স্থাপনায় Automated Billing System স্থাপন করা হয়েছে বিষয়টি কমিশন অবহিত হলো।",
           "fine_amount": "",
           "details": {
-            "presentation_summary": "বিষয়: Dotlines Bangladesh Ltd. (A2P SMS Aggregator) এর পরিদর্শন ও আইনানুগ ব্যবস্থা গ্রহণ সংক্রান্ত",
+            "presentation_summary": "বিষয়: A2P SMS Aggregator Enlistment Certificate প্রাপ্ত প্রতিষ্ঠান Dotlines Bangladesh Limited নামক প্রতিষ্ঠানটির স্থাপনায় Automated Billing System স্থাপন",
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "৬৭",
+            "remarks": ""
           }
         },
         {
           "agenda_no": "৩১",
-          "subject": "অন্যান্য বিষয় (MNO) এর পরিদর্শন ও আইনানুগ ব্যবস্থা গ্রহণ সংক্রান্ত",
-          "decision": "৬৫(৪) ধারায় ড. শামসুজ্জোহাকে শুনানী কর্মকর্তা নিয়োগ করা হলো এবং\n প্রশাসন বিভাগ কে প্রয়োজনীয় ব্যবস্থা গ্রহণের নির্দেশনা",
+          "subject": "কমিশন কর্তৃক আরোপিত প্রশাসনিক জরিমানার বিষয়ে মোবাইলফোন অপারেটরসমূহের আবেদন বিবেচনার জন্য বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ আইন, ২০০১ এর ধারা ৬৫(৪) অনুযায়ী একজন কর্মকর্তা নিয়োগ প্রসঙ্গে।",
+          "decision": "(ক) ভিওআইপি প্রযুক্তি ব্যবহার করে অবৈধভাবে কল আদান/প্রদান রোধকল্পে পরিচালিত অভিযানে জব্দকৃত/অবৈধ কল আদান/প্রদান এ ব্যবহৃত প্রতিটি সিম/রিম এর বিপরীতে কমিশনের স্মারক নং- ১৪.৩২.০০০০.০০৬.৩৬.০৫১.১৫.১৮৯; তারিখঃ ০৩/০৬/২০১৯ মোতাবেক জারীকৃত নির্দেশনাবলীর ০৭ (সাত) নং অনুচ্ছেদ অনুযায়ী সংশ্লিষ্ট মোবাইলফোন অপারেটরসমূহের উপর আরোপিত প্রশাসনিক জরিমানার বিপরীতে মোবাইলফোন অপারেটরসমূহ হতে প্রাপ্ত আবেদনসমূহ সামগ্রিকভাবে বিবেচনায় নিয়ে বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ আইন, ২০০১ এর ৬৫(৪) ধারা মোতাবেক যথাযথ পদ্ধতি ও সময়সীমার মধ্যে সিদ্ধান্ত প্রদানের নিমিত্ত জনাব ড. শামসুজ্জোহা, উপ-পরিচালক, ইএন্ডআই বিভাগ কে নিয়োগ প্রদানের সিদ্ধান্ত গৃহীত হলো।\n(খ) একই সাথে কমিশন কর্তৃক আইনের ৬৫ ধারা মোতাবেক উক্ত কর্মকর্তার নিয়োগের বিষয়ে প্রশাসন বিভাগ হতে অফিস আদেশ জারী করা হবে মর্মে সিদ্ধান্ত গৃহীত হলো।",
           "fine_amount": "",
           "details": {
-            "presentation_summary": "বিষয়: অন্যান্য বিষয় (MNO) এর পরিদর্শন ও আইনানুগ ব্যবস্থা গ্রহণ সংক্রান্ত",
+            "presentation_summary": "বিষয়: কমিশন কর্তৃক আরোপিত প্রশাসনিক জরিমানার বিষয়ে মোবাইলফোন অপারেটরসমূহের আবেদন বিবেচনার জন্য বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ আইন, ২০০১ এর ধারা ৬৫(৪) অনুযায়ী একজন কর্মকর্তা নিয়োগ প্রসঙ্গে।",
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "৬৭-৭০",
+            "remarks": ""
           }
         },
         {
@@ -2455,7 +2849,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2468,7 +2864,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2481,7 +2879,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2494,7 +2894,9 @@
             "tables": [],
             "implementation": "ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -2513,7 +2915,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮৯তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2526,7 +2930,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮৯তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2539,7 +2945,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮৯তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2552,7 +2960,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮৯তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2565,7 +2975,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: রিপোর্ট থেকে \nতথ্য নিতে হবে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -2584,7 +2996,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2597,7 +3011,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2610,7 +3026,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2623,7 +3041,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2636,7 +3056,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2649,7 +3071,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2662,7 +3086,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2675,7 +3101,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2688,7 +3116,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2701,7 +3131,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব এবং এল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2714,7 +3146,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2727,7 +3161,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2740,7 +3176,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2753,7 +3191,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব \nএল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2766,7 +3206,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব \n বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2779,7 +3221,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2792,7 +3236,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব এবং এল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2805,7 +3251,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2818,7 +3266,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2831,7 +3281,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2844,7 +3296,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2857,7 +3311,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2870,7 +3326,9 @@
             "tables": [],
             "implementation": "Finance, Revenue & E&I Division",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2883,7 +3341,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2896,7 +3356,9 @@
             "tables": [],
             "implementation": "অর্থ, হিসাব ও রাজস্ব বিভাগ এবং ইএন্ডআই ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -2915,7 +3377,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: রিপোর্ট থেকে \nতথ্য নিতে হবে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2928,7 +3392,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2941,7 +3407,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2954,7 +3422,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2967,7 +3437,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2980,7 +3452,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -2993,7 +3467,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3006,7 +3482,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3019,7 +3497,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3032,7 +3512,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট (মন্তব্য: ২৮৭তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3045,7 +3527,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3064,7 +3548,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3077,7 +3563,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3090,7 +3578,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3103,7 +3593,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3116,7 +3608,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3129,7 +3623,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3142,7 +3638,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3155,7 +3653,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3168,7 +3668,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3181,7 +3683,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3200,7 +3704,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3213,7 +3719,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3226,7 +3734,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ থেকে \nপরবর্তী কমিশন সভায় উপস্থাপন",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3239,7 +3749,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব \nএল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3252,7 +3764,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব \nএল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3265,7 +3779,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3278,7 +3794,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3291,7 +3809,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3304,7 +3824,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3317,7 +3839,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3330,7 +3854,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3349,7 +3875,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3362,7 +3890,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3375,7 +3905,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3388,7 +3920,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3401,7 +3935,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3420,7 +3956,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3433,7 +3971,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3446,7 +3986,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3459,7 +4001,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3472,7 +4016,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3485,7 +4031,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাবও রাজস্ব\nএল এল বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3498,7 +4046,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3511,7 +4061,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3524,7 +4076,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ\nএর আগে  ২৮১তম কমিশন সভায় রবি কে কারণ দর্শানোর পত্র প্রদানের \nনির্দেশনা প্রদান করা হয়  \nইএন্ডও বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3537,7 +4091,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব ও রাজস্ব বিভাগ\nএর আগে  ২৮১তম কমিশন সভায় রবি কে কারণ দর্শানোর পত্র প্রদানের \nনির্দেশনা প্রদান করা হয়\n  ইএন্ডও বিয়াভগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3550,7 +4106,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ হিসাব এবং\n  ইএন্ডও বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3569,7 +4127,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ডআই পরিচালক হিসেবে নবী স্যারের ১ম কমিশন সভা।  \nআইন বহির্ভূতভাবে কারণ দর্শানোর নোটিশ প্রদান এবং পরবর্তী কমিশন সভায় উপস্থাপন করে সময় ক্ষেপন এর সিদ্ধান্ত (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3582,7 +4142,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3595,7 +4157,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3608,7 +4172,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3621,7 +4187,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3634,7 +4202,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3647,7 +4217,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3660,7 +4232,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3673,7 +4247,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3686,7 +4262,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং পরবর্তী কমিশন সভায় উপস্থাপন (মন্তব্য: ২৮২তম কমিশন \nসভায় উপস্থাপন করা হয়েছে)",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3705,7 +4283,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ বিভাগ হতে তথ্য সংগ্রহ\nএস এস বিভাগ হতে হালনাগাদ তথ্য সংগ্রহ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3718,7 +4298,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ, হিসাব ও রাজস্ব বিভাগ \nএবং এস এস বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3731,7 +4313,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং ইএন্ড ও বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]
@@ -3750,7 +4334,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং এলএল ও অর্থ বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3763,7 +4349,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3776,7 +4364,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3789,7 +4379,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3802,7 +4394,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3815,7 +4409,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3828,7 +4424,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3841,7 +4439,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3854,7 +4454,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট এবং অর্থ , হিসাব ও রাজস্ব বিভাগ",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         },
         {
@@ -3867,7 +4469,9 @@
             "tables": [],
             "implementation": "এনফোর্সমেন্ট এন্ড ইন্সপেকশন ডিরেক্টরেট",
             "assigned_inspector": "",
-            "case_status": "চলমান"
+            "case_status": "চলমান",
+            "page": "",
+            "remarks": ""
           }
         }
       ]

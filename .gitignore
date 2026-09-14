@@ -25,5 +25,8 @@ logs/
 brain/
 scratch/
 all_tmp_*
-cmr306_pages/
-*.tmp
+# Ignore archived temporary scripts
+_archive/
+
+
+node_modules/
